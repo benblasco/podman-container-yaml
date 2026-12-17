@@ -18,5 +18,9 @@ opti.lan
 opti.lan
 hex.lan
 
+[docker_registry]
+micro.lan
+nuc.lan
+
 [all:vars]
 #ansible_ssh_common_args='-o ProxyCommand="ssh -p 49153 -W %h:%p -q bblasco@eraser215.ddns.net"'

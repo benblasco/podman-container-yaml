@@ -1,6 +1,6 @@
 ---
 - name: Run the podman system role
-  hosts: micro.lan,nuc.lan
+  hosts: docker_registry
   become: true
   vars:
     podman_run_as_user: bblasco
