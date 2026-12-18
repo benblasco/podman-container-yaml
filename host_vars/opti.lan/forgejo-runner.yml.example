@@ -20,4 +20,4 @@ forgejo_runner_labels:
 # Job containers (Buildah/aio), not the forgejo-runner pod — pin aio tag when upgrading.
 forgejo_runner_container_privileged: true
 forgejo_runner_container_network: podman
-forgejo_runner_container_options: "--security-opt label=disable --security-opt seccomp=unconfined --device /dev/fuse:rw -v /etc/containers/registries.conf.d:/etc/containers/registries.conf.d:ro"
+forgejo_runner_container_options: "--security-opt label=disable --security-opt seccomp=unconfined -v /etc/containers/storage.conf:/etc/containers/storage.conf:ro -v /etc/containers/registries.conf.d:/etc/containers/registries.conf.d:ro"
